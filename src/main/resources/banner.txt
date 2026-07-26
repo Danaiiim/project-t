@@ -1,0 +1,7 @@
+${AnsiColor.BRIGHT_YELLOW}
+       /\_/\
+      ( o.o )  Sales CRM Application
+       > ^ <   Running on Spring Boot ${spring-boot.version}
+      /  ~  \
+     /       \
+    (___/\___)
